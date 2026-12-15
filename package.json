@@ -1,0 +1,9 @@
+{
+  "name": "two-strangers-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Anonymous random text chat (Bangla/English)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
