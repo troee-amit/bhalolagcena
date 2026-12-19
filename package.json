@@ -1,9 +1,17 @@
 {
-  "name": "two-strangers-clone",
+  "name": "bhalolagcena",
   "version": "1.0.0",
-  "private": true,
-  "description": "Anonymous random text chat (Bangla/English)",
+  "description": "বেনামী র‍্যান্ডম টেক্সট চ্যাট ওয়েবসাইট",
   "main": "server.js",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" }
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.5"
+  },
+  "license": "MIT"
 }
